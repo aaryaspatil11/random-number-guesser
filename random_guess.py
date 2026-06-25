@@ -13,7 +13,6 @@ def giveHint(number, guess):
 
 def runGuess():
     secretNumber = getRandomNumber()
-    print(f"guess: {secretNumber}")
     # Update the code below
     while True:
         user_guess = int(input("Enter a number between 1 and 100: "))
